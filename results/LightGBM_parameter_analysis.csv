@@ -1,0 +1,9 @@
+params,CV RMSE,CV Std
+"{'learning_rate': 0.05, 'n_estimators': 100, 'num_leaves': 15}",0.125992137121685,0.018710641982327643
+"{'learning_rate': 0.05, 'n_estimators': 100, 'num_leaves': 31}",0.12892348032261225,0.018617770980741053
+"{'learning_rate': 0.1, 'n_estimators': 100, 'num_leaves': 15}",0.12960022137134777,0.02109913607396464
+"{'learning_rate': 0.05, 'n_estimators': 200, 'num_leaves': 15}",0.12971342602206326,0.01959499589983811
+"{'learning_rate': 0.05, 'n_estimators': 200, 'num_leaves': 31}",0.13233468854130717,0.01855307877759878
+"{'learning_rate': 0.1, 'n_estimators': 100, 'num_leaves': 31}",0.1327665040336096,0.02154802300095332
+"{'learning_rate': 0.1, 'n_estimators': 200, 'num_leaves': 15}",0.13291958078494648,0.021133093034389462
+"{'learning_rate': 0.1, 'n_estimators': 200, 'num_leaves': 31}",0.13470701702600701,0.021436682107631305

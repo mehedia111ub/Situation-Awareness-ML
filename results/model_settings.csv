@@ -1,0 +1,3 @@
+Model,Best Parameters,CV RMSE,Training Time (s),Tuning Time (s)
+XGBoost,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 100}",0.12362603797373095,0.13335561752319336,28.96695929999987
+LightGBM,"{'learning_rate': 0.05, 'n_estimators': 100, 'num_leaves': 15}",0.125992137121685,0.13893413543701172,6.4206388000020524
